@@ -27,6 +27,8 @@ a {
 
 button {
 
+    color: black;
+
     border: none;
     background: rgba(128, 110, 192, 0.4);
     backdrop-filter: blur(10px) saturate(180%);
